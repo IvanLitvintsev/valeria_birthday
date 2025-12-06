@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Приглашение | День рождения</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+  <script src="form.js" defer></script>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+  <script type="text/javascript">
+    emailjs.init('Ymm5-vIj2-sbaX0vu');
+  </script>
+  <link rel="icon" href="fav.ico" type="image/x-icon">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Great+Vibes&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&display=swap">
+</head>
+
+<body>
+  <!-- Секция 1: Обращение к гостям -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1 class="main-title">Дорогие друзья!</h1>
+      <p class="subtitle">Приглашаю вас на&nbsp;свой праздник</p>
+      <p class="anniversary">в честь моего<br><span class="highlight-anniversary">Юбилея</span></p>
+
+      <div class="welcome-message animate-element">
+        <p class="message-text">С нетерпением жду счастливой встречи, ваших добрых и&nbsp;искренних улыбок, тёплых слов
+          и&nbsp;весёлого настроения.</p>
+        <p class="message-text">Надеюсь, вы обязательно придёте и&nbsp;сможете превратить мой праздник в&nbsp;самый
+          памятный и&nbsp;радостный день.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider animate-element">
+    <img src="lavender.png" alt="Лаванда" class="lavender-divider">
+  </div>
+
+  <!-- Секция 2: Время и место торжества -->
+  <section class="place-section">
+    <div class="container">
+      <h2 class="section-title animate-element">Жду вас</h2>
+
+      <div class="section-content animate-element">
+        <p class="main-text"><span class="highlight">7 января 2026</span><br>в <span class="highlight">17:00</span>
+        </p>
+        <p class="sub-text">В ресторане "Парк Отель Васильевский"</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider animate-element">
+    <img src="lavender.png" alt="Лаванда" class="lavender-divider">
+  </div>
+
+  <!-- Секция 3: Пожелания именинницы -->
+  <section class="wishes-section">
+    <div class="container">
+      <h2 class="section-title animate-element">Пожелания</h2>
+
+      <div class="section-content animate-element">
+        <p class="wishes-text">Главное для меня - ваше внимание!</p>
+        <p class="wishes-text">А самым главным подарком будет ваше хорошее настроение на&nbsp;моём празднике!</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider animate-element">
+    <img src="lavender.png" alt="Лаванда" class="lavender-divider">
+  </div>
+
+  <!-- Секция 4: Таймер обратного отсчёта -->
+  <section class="countdown-section">
+    <div class="container">
+      <h2 class="countdown-title animate-element">До праздника<br><span class="subtitle-line">осталось</span></h2>
+
+      <div id="countdown-timer" class="countdown">
+        <div class="time-unit">
+          <span class="time-number" id="days">00</span>
+          <span class="time-label">дней</span>
+        </div>
+        <div class="time-unit">
+          <span class="time-number" id="hours">00</span>
+          <span class="time-label">часов</span>
+        </div>
+        <div class="time-unit">
+          <span class="time-number" id="minutes">00</span>
+          <span class="time-label">минут</span>
+        </div>
+        <div class="time-unit">
+          <span class="time-number" id="seconds">00</span>
+          <span class="time-label">секунд</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider animate-element">
+    <img src="lavender.png" alt="Лаванда" class="lavender-divider">
+  </div>
+
+  <!-- Секция 5: Форма подтверждения -->
+  <section class="form-section">
+    <div class="container">
+      <h2 class="section-title animate-element">Подтверждение участия</h2>
+
+      <div class="form-container visible" id="formContainer">
+        <form class="guest-form" id="guestForm">
+          <div class="form-header">
+            <p>Пожалуйста, подтвердите своё присутствие и&nbsp;предпочтения:</p>
+          </div>
+
+          <div class="form-group">
+            <label>Буду присутствовать *</label>
+            <div class="radio-group">
+              <label class="radio-option">
+                <input type="radio" name="attendance" value="да" checked>
+                <span class="radio-custom"></span>
+                <span class="option-text">Да, обязательно приду</span>
+              </label>
+              <label class="radio-option">
+                <input type="radio" name="attendance" value="нет">
+                <span class="radio-custom"></span>
+                <span class="option-text">Нет, к сожалению, не смогу</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label>Предпочитаемый алкоголь (можно выбрать несколько)</label>
+            <div class="checkbox-group">
+              <label class="checkbox-option">
+                <input type="checkbox" name="alcoholPreference" value="вино белое">
+                <span class="checkbox-custom"></span>
+                <span class="option-text">Вино белое</span>
+              </label>
+              <label class="checkbox-option">
+                <input type="checkbox" name="alcoholPreference" value="вино красное">
+                <span class="checkbox-custom"></span>
+                <span class="option-text">Вино красное</span>
+              </label>
+              <label class="checkbox-option">
+                <input type="checkbox" name="alcoholPreference" value="шампанское">
+                <span class="checkbox-custom"></span>
+                <span class="option-text">Шампанское</span>
+              </label>
+              <label class="checkbox-option">
+                <input type="checkbox" name="alcoholPreference" value="коньяк">
+                <span class="checkbox-custom"></span>
+                <span class="option-text">Коньяк</span>
+              </label>
+              <label class="checkbox-option">
+                <input type="checkbox" name="alcoholPreference" value="безалкогольные напитки">
+                <span class="checkbox-custom"></span>
+                <span class="option-text">Безалкогольные напитки</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="guestName">Ваше имя *</label>
+            <input type="text" id="guestName" name="guestName" placeholder="Введите ваше имя" required>
+          </div>
+
+          <button type="submit" class="submit-button" id="submitButton">
+            Отправить
+          </button>
+        </form>
+      </div>
+      <div class="form-deadline animate-element">
+        Просьба прислать ответ до&nbsp;<strong>15.12.2025</strong>
+      </div>
+    </div>
+  </section>
+
+  <!-- Секция 6: Заключение -->
+  <section class="final-section">
+    <div class="container">
+      <div class="final-content">
+        <div class="farewell-phrase animate-element">
+          Жду каждого из&nbsp;вас!
+        </div>
+        <div class="birthday-person animate-element">
+          Валерия
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Фоновая музыка -->
+  <audio id="background-music" loop autoplay>
+    <source src="background-music.mp3" type="audio/mpeg">
+    Ваш браузер не поддерживает аудио элемент.
+  </audio>
+
+  <!-- Кнопка управления музыкой -->
+  <div class="music-control" id="musicControl">
+    <button class="music-btn">
+      <span class="music-icon">♪</span>
+    </button>
+  </div>
+
+</body>
+
+</html>
